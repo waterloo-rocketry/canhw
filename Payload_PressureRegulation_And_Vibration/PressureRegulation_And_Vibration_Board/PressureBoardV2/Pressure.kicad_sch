@@ -751,18 +751,6 @@
 		)
 	)
 	(rectangle
-		(start 166.37 76.2)
-		(end 173.99 83.82)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "44c70c69-cd20-4a74-ba5a-9dc010cdff94")
-	)
-	(rectangle
 		(start 104.14 66.04)
 		(end 187.96 124.46)
 		(stroke
@@ -774,25 +762,15 @@
 		)
 		(uuid "c5396de0-9e42-419b-a255-4f50f93cddfc")
 	)
-	(text "Application circuit from dataheet"
+	(text "Presseure sensor application circuit from datasheet (see reference)"
 		(exclude_from_sim no)
-		(at 119.888 65.024 0)
+		(at 137.16 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 		(uuid "657de890-ed25-4bc7-8109-512f5cb9a6ed")
-	)
-	(text "From datasheet"
-		(exclude_from_sim no)
-		(at 173.482 74.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "d66ac727-de3b-4a19-9ac7-e192b436400b")
 	)
 	(junction
 		(at 170.18 87.63)
@@ -996,7 +974,7 @@
 		(uuid "3d0ead73-9a70-4e1e-bf53-c61c9297eb9d")
 	)
 	(hierarchical_label "MOSI"
-		(shape input)
+		(shape bidirectional)
 		(at 153.6059 92.71 0)
 		(effects
 			(font
@@ -1079,84 +1057,6 @@
 			(project "PressureBoardV2"
 				(path "/95dd99f9-79df-465e-aa70-8ba144bcd084/a77eaee4-d2be-4ff9-9f43-4acf8ef9c72b"
 					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 170.18 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "153e41ce-6d99-4261-b464-6e9880027fad")
-		(property "Reference" "#PWR08"
-			(at 170.18 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V"
-			(at 170.18 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 170.18 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 170.18 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d090451c-48f1-4812-a5d4-601fb024c28c")
-		)
-		(instances
-			(project "PressureBoardV2"
-				(path "/95dd99f9-79df-465e-aa70-8ba144bcd084/a77eaee4-d2be-4ff9-9f43-4acf8ef9c72b"
-					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -1366,6 +1266,84 @@
 			(project "PressureBoardV2"
 				(path "/95dd99f9-79df-465e-aa70-8ba144bcd084/a77eaee4-d2be-4ff9-9f43-4acf8ef9c72b"
 					(reference "A1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 170.18 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3d72f620-fc32-45bc-ad70-f53c6a15e07a")
+		(property "Reference" "#PWR05"
+			(at 170.18 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 170.18 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 170.18 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e1b7e13-f6ed-446d-984a-525b25e94697")
+		)
+		(instances
+			(project "PressureBoardV2"
+				(path "/95dd99f9-79df-465e-aa70-8ba144bcd084/a77eaee4-d2be-4ff9-9f43-4acf8ef9c72b"
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
