@@ -2610,6 +2610,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "added 1u for vdda"
+		(exclude_from_sim no)
+		(at 200.914 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "837ed5a0-dcc8-4350-af37-61868fde003f")
+	)
 	(text "1x 4.7u overall\n100n per vdd/vbat/vdda"
 		(exclude_from_sim no)
 		(at 191.77 46.99 0)
@@ -2620,6 +2630,16 @@
 			(justify left bottom)
 		)
 		(uuid "954e7181-facb-419d-a09c-4e35d47a9165")
+	)
+	(text "used h523 since 2 fdcan required"
+		(exclude_from_sim no)
+		(at 175.26 145.034 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e253a0ee-ebfd-4627-a935-12b105871b52")
 	)
 	(junction
 		(at 80.01 53.34)
@@ -2680,6 +2700,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "60992cfa-b8e1-4383-a840-f4ae1585f972")
+	)
+	(junction
+		(at 223.52 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "68feadeb-08ac-4bd5-a797-7764d4ed4c2f")
 	)
 	(junction
 		(at 191.77 27.94)
@@ -3209,6 +3235,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 27.94) (xy 230.505 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54bdfb07-a9e5-4126-86fd-3263052e3ffe")
+	)
+	(wire
+		(pts
 			(xy 40.64 110.49) (xy 40.64 116.84)
 		)
 		(stroke
@@ -3279,6 +3315,16 @@
 	)
 	(wire
 		(pts
+			(xy 230.505 27.94) (xy 230.505 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6955437f-1bd5-41a3-9b55-2f001ae3fbfd")
+	)
+	(wire
+		(pts
 			(xy 148.59 43.18) (xy 148.59 45.72)
 		)
 		(stroke
@@ -3296,6 +3342,16 @@
 			(type default)
 		)
 		(uuid "6dcd8edf-0789-414a-83b3-406805b44730")
+	)
+	(wire
+		(pts
+			(xy 230.505 38.1) (xy 230.505 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70e630d7-ccca-4ace-8d55-ef0c029a536e")
 	)
 	(wire
 		(pts
@@ -3466,6 +3522,16 @@
 			(type default)
 		)
 		(uuid "a61e10a1-7db3-4554-b756-58af07207b23")
+	)
+	(wire
+		(pts
+			(xy 223.52 38.1) (xy 230.505 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8dddd5a-a7ec-4a50-b1e2-bc91e23b4a84")
 	)
 	(wire
 		(pts
@@ -4208,6 +4274,87 @@
 			(project "CAN_relay"
 				(path "/7d9301b1-e999-46df-bf5c-a3e294f4485f/82f2fa2b-edd8-40c8-893b-27edd456e7d3"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 230.505 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "22681556-7fac-408a-9faf-f8c58169a792")
+		(property "Reference" "C12"
+			(at 231.775 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1u"
+			(at 231.775 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 231.4702 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 230.505 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 230.505 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5f862ae8-4c84-4542-8899-18fd87ec0a43")
+		)
+		(pin "2"
+			(uuid "f942179d-69dd-4c2d-a991-162f1b3a5317")
+		)
+		(instances
+			(project "CAN_relay"
+				(path "/7d9301b1-e999-46df-bf5c-a3e294f4485f/82f2fa2b-edd8-40c8-893b-27edd456e7d3"
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -5125,7 +5272,7 @@
 		(dnp no)
 		(uuid "6cd1f19c-0a20-47ef-9973-a9c694e2ec02")
 		(property "Reference" "C5"
-			(at 218.44 30.48 0)
+			(at 217.932 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5136,7 +5283,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 217.17 35.56 0)
+			(at 217.678 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6503,7 +6650,7 @@
 			)
 		)
 		(property "Value" "4.7u"
-			(at 193.04 35.56 0)
+			(at 192.024 35.306 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6651,7 +6798,7 @@
 		(dnp no)
 		(uuid "cf3da3c0-4325-4fc5-9286-ea0280ec0270")
 		(property "Reference" "C6"
-			(at 224.79 30.48 0)
+			(at 224.536 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6662,7 +6809,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 223.52 35.56 0)
+			(at 224.536 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

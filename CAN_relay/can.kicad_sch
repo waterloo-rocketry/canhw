@@ -2224,10 +2224,6 @@
 		(uuid "751314d9-a553-48d8-b1fa-561fc6507bde")
 	)
 	(no_connect
-		(at 200.66 124.46)
-		(uuid "778e37dc-82e2-40d3-9b00-996e658f4dc8")
-	)
-	(no_connect
 		(at 66.04 116.84)
 		(uuid "a6d00c31-13b8-4aff-9e08-32d57e8ec93c")
 	)
@@ -2239,9 +2235,15 @@
 		(at 66.04 72.39)
 		(uuid "b866823d-6d0f-4788-9c61-d6fc0de88ec3")
 	)
-	(no_connect
-		(at 203.2 68.58)
-		(uuid "cbff327d-65f2-419a-b246-93a32ee055ba")
+	(wire
+		(pts
+			(xy 203.2 124.46) (xy 200.66 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02f84f5f-3b0e-43b1-b391-9d7f6396148d")
 	)
 	(wire
 		(pts
@@ -2472,6 +2474,16 @@
 			(type default)
 		)
 		(uuid "4a2e5421-dd4b-405a-871a-de5c8a5e0d21")
+	)
+	(wire
+		(pts
+			(xy 205.74 68.58) (xy 203.2 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "563656e6-777c-4653-beb8-5b26b124906e")
 	)
 	(wire
 		(pts
@@ -2795,6 +2807,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 124.46) (xy 203.2 128.2958)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9468170c-6b81-40f3-b121-24a61c80fc44")
+	)
+	(wire
+		(pts
 			(xy 90.17 160.02) (xy 99.06 160.02)
 		)
 		(stroke
@@ -2922,6 +2944,16 @@
 			(type default)
 		)
 		(uuid "b0ec5eb5-d47a-4d93-9167-c9e46fb435f2")
+	)
+	(wire
+		(pts
+			(xy 205.74 68.58) (xy 205.74 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1fc8f73-8cca-48ef-8498-4114f8a418b9")
 	)
 	(wire
 		(pts
@@ -3682,6 +3714,84 @@
 			(project "CAN_relay"
 				(path "/7d9301b1-e999-46df-bf5c-a3e294f4485f/aaa2137d-b414-4b36-bd3f-b407a18b4045"
 					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 203.2 128.2958 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "14586e98-6131-4be1-9da6-092ec7c3b27a")
+		(property "Reference" "#PWR039"
+			(at 203.2 134.6458 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 203.2 133.3758 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 128.2958 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 128.2958 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 203.2 128.2958 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f4492e19-2e51-43ba-9a77-97d20c8b291c")
+		)
+		(instances
+			(project "CAN_relay"
+				(path "/7d9301b1-e999-46df-bf5c-a3e294f4485f/aaa2137d-b414-4b36-bd3f-b407a18b4045"
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -6065,6 +6175,84 @@
 			(project "CAN_relay"
 				(path "/7d9301b1-e999-46df-bf5c-a3e294f4485f/aaa2137d-b414-4b36-bd3f-b407a18b4045"
 					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 205.74 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e3df1274-9b85-474a-a59f-073893689a5b")
+		(property "Reference" "#PWR038"
+			(at 205.74 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 205.74 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 205.74 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3d6e4527-b60b-493a-9818-144ee8b8751b")
+		)
+		(instances
+			(project "CAN_relay"
+				(path "/7d9301b1-e999-46df-bf5c-a3e294f4485f/aaa2137d-b414-4b36-bd3f-b407a18b4045"
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
