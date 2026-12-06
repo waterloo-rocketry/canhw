@@ -11,49 +11,77 @@
 		(company "Waterloo Rocketry")
 	)
 	(lib_symbols)
+	(no_connect
+		(at 95.25 82.55)
+		(uuid "97cfb385-6e52-4a46-b176-1d9752a25525")
+	)
+	(no_connect
+		(at 95.25 71.12)
+		(uuid "c798617a-2fc4-4d70-89ee-acd3c8e6dd1b")
+	)
 	(wire
 		(pts
-			(xy 85.725 81.915) (xy 97.155 81.915)
+			(xy 132.08 69.85) (xy 154.94 69.85)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8f63e27e-8cca-4529-a370-8f1febde7d2b")
+		(uuid "2be7a313-f74f-489d-bf96-4d31b4f74600")
 	)
 	(wire
 		(pts
-			(xy 85.725 71.755) (xy 97.155 71.755)
+			(xy 132.08 74.93) (xy 154.94 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fb3189da-dfdd-42f6-b26e-5f8ad0a2a93b")
+		(uuid "2d83d595-cb6b-4e2f-9b0e-4b125af193aa")
 	)
-	(label "ST1"
-		(at 85.725 71.755 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(wire
+		(pts
+			(xy 95.25 71.12) (xy 99.06 71.12)
 		)
-		(uuid "03a3b769-1d7e-42d8-8189-f1c241606860")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f4ba372-e814-4ffb-9f76-9d3a1779572c")
 	)
-	(label "ST2"
-		(at 85.725 81.915 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(wire
+		(pts
+			(xy 132.08 80.01) (xy 154.94 80.01)
 		)
-		(uuid "fa02b790-33bc-4f6d-b048-e60ec0ecde67")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cc0aced-0852-44ac-935b-6726bdfb14a8")
+	)
+	(wire
+		(pts
+			(xy 95.25 82.55) (xy 99.06 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a617dccc-ed25-495e-a711-9d6fb30bf78c")
+	)
+	(wire
+		(pts
+			(xy 132.08 85.09) (xy 154.94 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6fdd1fa-b009-46d4-8a2a-aee3fc983b68")
 	)
 	(sheet
-		(at 156.21 66.675)
-		(size 40.64 33.655)
+		(at 154.94 65.405)
+		(size 20.32 23.495)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -68,7 +96,7 @@
 		)
 		(uuid "0434a9a9-a5c5-4c37-86d7-74bd07762190")
 		(property "Sheetname" "LSM6DSV320X"
-			(at 156.21 65.9634 0)
+			(at 154.94 64.6934 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -79,7 +107,7 @@
 			)
 		)
 		(property "Sheetfile" "LSM6DSV320X.kicad_sch"
-			(at 156.21 100.9146 0)
+			(at 154.94 89.4846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -89,9 +117,9 @@
 				(justify left top)
 			)
 		)
-		(pin "CS" input
-			(at 156.21 69.85 180)
-			(uuid "34b33474-0a5d-40bb-a128-548cb746fe4f")
+		(pin "IMU_SDA" bidirectional
+			(at 154.94 80.01 180)
+			(uuid "fde4480a-3b1b-421f-a845-e6353cc69179")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -99,9 +127,9 @@
 				(justify left)
 			)
 		)
-		(pin "SCL" input
-			(at 156.21 72.39 180)
-			(uuid "8406032e-00be-4179-b6e5-7da410851f7a")
+		(pin "IMU_INT2" output
+			(at 154.94 85.09 180)
+			(uuid "ad95ef5c-89ed-4a48-82c6-70d3e6d093a0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -109,9 +137,9 @@
 				(justify left)
 			)
 		)
-		(pin "SDA" bidirectional
-			(at 156.21 74.93 180)
-			(uuid "f5e499c9-97cc-46ee-9158-a8ab9441f403")
+		(pin "IMU_INT1" output
+			(at 154.94 69.85 180)
+			(uuid "23bbb204-e445-4280-a568-d755b20a643a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -119,34 +147,14 @@
 				(justify left)
 			)
 		)
-		(pin "SDO{slash}TA0" bidirectional
-			(at 156.21 77.47 180)
-			(uuid "c30ebaea-f712-42b0-9366-3204ed642e4e")
+		(pin "IMU_SCL" input
+			(at 154.94 74.93 180)
+			(uuid "47c8a9c4-dd42-42fc-97e6-ffafdc56a674")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-		(pin "INT1" output
-			(at 196.85 69.85 0)
-			(uuid "a67c6509-0bc8-46f4-abe1-6af82493774a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "INT2" output
-			(at 196.85 72.39 0)
-			(uuid "ed6744a9-51bb-4f2a-b091-1865efe6379a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 		(instances
@@ -158,8 +166,8 @@
 		)
 	)
 	(sheet
-		(at 97.155 65.405)
-		(size 35.56 22.86)
+		(at 99.06 65.405)
+		(size 33.02 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -174,7 +182,7 @@
 		)
 		(uuid "a9408d3e-190b-4221-a927-6e00fbacabb0")
 		(property "Sheetname" "Connector"
-			(at 97.155 64.6934 0)
+			(at 99.06 64.6934 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -185,7 +193,7 @@
 			)
 		)
 		(property "Sheetfile" "connector.kicad_sch"
-			(at 97.155 88.8496 0)
+			(at 99.06 88.8496 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -196,7 +204,7 @@
 			)
 		)
 		(pin "ADC_ALERT" input
-			(at 132.715 84.455 0)
+			(at 132.08 85.09 0)
 			(uuid "839c8bcb-a807-45f0-bd1d-c04ede88c2a5")
 			(effects
 				(font
@@ -206,7 +214,7 @@
 			)
 		)
 		(pin "ACCEL_INT" input
-			(at 132.715 69.215 0)
+			(at 132.08 69.85 0)
 			(uuid "ff82bae2-3252-496b-9acf-85c6735a7c68")
 			(effects
 				(font
@@ -216,7 +224,7 @@
 			)
 		)
 		(pin "ST2" output
-			(at 97.155 81.915 180)
+			(at 99.06 82.55 180)
 			(uuid "507b7535-38a5-420c-8245-5b862a1edf5a")
 			(effects
 				(font
@@ -226,7 +234,7 @@
 			)
 		)
 		(pin "ST1" output
-			(at 97.155 71.755 180)
+			(at 99.06 71.12 180)
 			(uuid "efb96636-8676-43f3-a796-30b79acb3609")
 			(effects
 				(font
@@ -236,7 +244,7 @@
 			)
 		)
 		(pin "ADI_SDA" bidirectional
-			(at 132.715 79.375 0)
+			(at 132.08 80.01 0)
 			(uuid "4d613a33-64c2-4013-acc7-3ed969e7974e")
 			(effects
 				(font
@@ -246,7 +254,7 @@
 			)
 		)
 		(pin "ADI_SCL" output
-			(at 132.715 74.295 0)
+			(at 132.08 74.93 0)
 			(uuid "9b7e4541-26e3-4818-8121-edbf473e4c58")
 			(effects
 				(font
