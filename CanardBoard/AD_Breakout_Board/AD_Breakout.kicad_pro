@@ -505,6 +505,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -544,7 +545,7 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.15,
         "tuning_profile": "",
-        "via_diameter": 0.6,
+        "via_diameter": 0.5,
         "via_drill": 0.3,
         "wire_width": 6
       }
@@ -670,10 +671,10 @@
           "show": false
         },
         {
-          "group_by": false,
+          "group_by": true,
           "label": "Height",
           "name": "Height",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -685,6 +686,12 @@
           "group_by": false,
           "label": "#",
           "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KiLib_Generator",
+          "name": "KiLib_Generator",
           "show": false
         }
       ],
@@ -754,23 +761,15 @@
     ],
     [
       "b05bc53b-5093-465e-a15b-5a6b1af08aa3",
-      "Gyroscope"
+      "ADXRS649 Gyro"
     ],
     [
-      "f0d48ad6-db1f-432e-b15d-392fd5eb141d",
-      "Accelerometer"
+      "489479cc-244e-46df-9a88-95b0cce98c19",
+      "ADXRS290 Gyro"
     ],
     [
-      "7057b2d3-09b0-4d9a-8e90-4071eb85bd5f",
-      "ADC"
-    ],
-    [
-      "a9408d3e-190b-4221-a927-6e00fbacabb0",
-      "Connector"
-    ],
-    [
-      "44aa141d-4069-4f21-b214-eced32791be8",
-      "Voltage Filtering and Ref"
+      "288138c1-396d-4bf8-a5fa-e4c13dd06fef",
+      "ADXL382 Accel"
     ]
   ],
   "text_variables": {},
