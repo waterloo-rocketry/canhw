@@ -1703,6 +1703,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Gain: 100V/V"
+		(exclude_from_sim no)
+		(at 240.284 122.428 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "295f8f77-d8e8-42f7-b558-7b3fa8e05f5f")
+	)
 	(text "Pull up resistor to VIN to reduce current\nSee pg 11 for more details"
 		(exclude_from_sim no)
 		(at 74.168 52.07 0)
@@ -1738,7 +1748,7 @@
 	)
 	(text " shunt resistor calculate\nbased on max current draw on google  doc"
 		(exclude_from_sim no)
-		(at 241.808 53.848 0)
+		(at 262.128 56.642 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1758,21 +1768,17 @@
 		)
 		(uuid "b6dfdcf5-df18-488e-a70d-4f454ee6c841")
 	)
-	(text "Gain: 100V/V"
-		(exclude_from_sim no)
-		(at 279.4 89.662 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "e4b8f047-d39a-4731-b6ab-6377878a756f")
-	)
 	(junction
 		(at 248.92 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0d6735db-3a03-480d-9225-7fc0de901a4b")
+	)
+	(junction
+		(at 255.27 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "24c43a8b-f263-4e51-a339-1a2cc4ba4a09")
 	)
 	(junction
 		(at 66.04 55.88)
@@ -1799,22 +1805,28 @@
 		(uuid "40198d20-e217-456a-89c5-77693075190f")
 	)
 	(junction
-		(at 264.16 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "43384ffe-dfb3-4b66-8bc2-41e8b99ca0de")
-	)
-	(junction
 		(at 213.36 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5db8b775-3298-4d55-8059-af3ae0bda628")
 	)
 	(junction
+		(at 275.59 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f2dad32-fadd-468c-a4d8-bef60541cb81")
+	)
+	(junction
 		(at 71.12 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e12476e-8eea-4654-9122-6274c526557d")
+	)
+	(junction
+		(at 252.73 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7cb1fe9b-e516-4e80-81f2-61390e91fd57")
 	)
 	(junction
 		(at 82.55 55.88)
@@ -1827,12 +1839,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "942852d3-22bf-447e-8e28-720c3cb25386")
-	)
-	(junction
-		(at 276.86 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a7df2018-d8fe-495a-83a1-62da102c4ae3")
 	)
 	(junction
 		(at 240.03 67.31)
@@ -1858,15 +1864,19 @@
 		(color 0 0 0 0)
 		(uuid "ec9bb39e-594f-4654-bd2c-194ab0ccdfd5")
 	)
-	(junction
-		(at 304.8 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "faf32324-8664-4c96-a881-f799ebae5f6d")
-	)
 	(no_connect
 		(at 114.3 67.31)
 		(uuid "29f16353-ea01-4691-9850-b56abf9d4fd3")
+	)
+	(wire
+		(pts
+			(xy 241.3 142.24) (xy 233.68 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "040df024-6ae2-4371-9f52-6b53bdbcf35f")
 	)
 	(wire
 		(pts
@@ -1890,23 +1900,13 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 72.39) (xy 248.92 72.39)
+			(xy 275.59 106.68) (xy 276.86 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0a698648-6fd8-478d-80f6-578591ed851b")
-	)
-	(wire
-		(pts
-			(xy 285.75 46.99) (xy 276.86 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1097307d-a86e-46c8-8346-fefcfd89603a")
+		(uuid "12a5dfd0-bfd5-4910-8374-7d571ba010fd")
 	)
 	(wire
 		(pts
@@ -1920,23 +1920,13 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 81.28) (xy 304.8 83.82)
+			(xy 256.54 142.24) (xy 252.73 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "15b60bde-4913-4867-9e76-76be18ed5933")
-	)
-	(wire
-		(pts
-			(xy 276.86 46.99) (xy 276.86 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15d707c6-af97-43d4-9028-096fb511d3b9")
+		(uuid "171ab036-5029-40ce-a017-0177ff257b35")
 	)
 	(wire
 		(pts
@@ -1947,6 +1937,16 @@
 			(type default)
 		)
 		(uuid "17314532-2d57-45ad-92c1-267bd36587cc")
+	)
+	(wire
+		(pts
+			(xy 260.35 67.31) (xy 260.35 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b934877-0fb0-4045-aab9-34bc4381b207")
 	)
 	(wire
 		(pts
@@ -1970,13 +1970,13 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 74.93) (xy 264.16 74.93)
+			(xy 275.59 114.3) (xy 275.59 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1d975ff9-5ecc-4eee-84bc-6abf90a923d8")
+		(uuid "203f59aa-77de-4e4e-bf0a-4cde58349d5b")
 	)
 	(wire
 		(pts
@@ -2007,16 +2007,6 @@
 			(type default)
 		)
 		(uuid "3204fd42-2bb0-4057-9ae6-7ed3b6164026")
-	)
-	(wire
-		(pts
-			(xy 276.86 46.99) (xy 276.86 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "331359c2-5039-4a1d-848f-03a4c6c3d30e")
 	)
 	(wire
 		(pts
@@ -2080,16 +2070,6 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 69.85) (xy 300.99 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48a4f192-c2a9-4fb6-a9b2-4e4cab444465")
-	)
-	(wire
-		(pts
 			(xy 149.86 64.77) (xy 162.56 64.77)
 		)
 		(stroke
@@ -2107,6 +2087,36 @@
 			(type default)
 		)
 		(uuid "4f08a419-ad04-464a-9aec-532e07e589ac")
+	)
+	(wire
+		(pts
+			(xy 260.35 86.36) (xy 255.27 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fdb60a3-e703-4319-a724-abb640af0659")
+	)
+	(wire
+		(pts
+			(xy 275.59 133.35) (xy 275.59 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50e3edc4-6137-42f5-a357-20f0298ac3c7")
+	)
+	(wire
+		(pts
+			(xy 252.73 128.27) (xy 252.73 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5110ec39-afa0-45ae-929a-f7056ac7166d")
 	)
 	(wire
 		(pts
@@ -2140,13 +2150,13 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 74.93) (xy 264.16 82.55)
+			(xy 247.65 97.79) (xy 240.03 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5aa9b26d-8899-42da-9bb4-6f3463407489")
+		(uuid "55ec6e15-55e0-463c-895d-985d1aeffdaf")
 	)
 	(wire
 		(pts
@@ -2170,6 +2180,16 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 99.06) (xy 255.27 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68788b30-7cbf-4832-a5a2-cab02e41f5d5")
+	)
+	(wire
+		(pts
 			(xy 44.45 60.96) (xy 53.34 60.96)
 		)
 		(stroke
@@ -2190,6 +2210,16 @@
 	)
 	(wire
 		(pts
+			(xy 250.19 72.39) (xy 250.19 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78eb260f-acd9-4741-a9bc-c19c6f10191e")
+	)
+	(wire
+		(pts
 			(xy 213.36 76.2) (xy 213.36 77.47)
 		)
 		(stroke
@@ -2207,6 +2237,26 @@
 			(type default)
 		)
 		(uuid "7cbf1fde-c365-4013-aa35-3cb2982d6b90")
+	)
+	(wire
+		(pts
+			(xy 247.65 105.41) (xy 247.65 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d88012e-2453-4ea4-895f-dec2075c9d2f")
+	)
+	(wire
+		(pts
+			(xy 250.19 72.39) (xy 248.92 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "807bc1f7-47f6-4a34-9354-3262320a445f")
 	)
 	(wire
 		(pts
@@ -2280,16 +2330,6 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 57.15) (xy 264.16 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94949e6a-eedb-4ccb-8849-b895f0cf845f")
-	)
-	(wire
-		(pts
 			(xy 185.42 67.31) (xy 191.77 67.31)
 		)
 		(stroke
@@ -2310,13 +2350,13 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 67.31) (xy 267.97 67.31)
+			(xy 248.92 142.24) (xy 252.73 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9d3946f8-0b7e-499d-91da-eddf879ffce6")
+		(uuid "9d6998f2-8c83-4291-b020-ac1a33f70dca")
 	)
 	(wire
 		(pts
@@ -2340,6 +2380,16 @@
 	)
 	(wire
 		(pts
+			(xy 275.59 106.68) (xy 275.59 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad49fada-1ad7-41b9-9acf-0aa4eaccdde1")
+	)
+	(wire
+		(pts
 			(xy 31.75 50.8) (xy 53.34 50.8)
 		)
 		(stroke
@@ -2357,6 +2407,16 @@
 			(type default)
 		)
 		(uuid "b199c0b7-947c-40c0-9816-87f1666e76de")
+	)
+	(wire
+		(pts
+			(xy 275.59 114.3) (xy 264.16 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b206c62e-9569-4c1d-b9b3-5786eacec41f")
 	)
 	(wire
 		(pts
@@ -2420,16 +2480,6 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 69.85) (xy 293.37 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8c5b247-6223-495f-b2b8-a466ff7b44fe")
-	)
-	(wire
-		(pts
 			(xy 224.79 76.2) (xy 224.79 77.47)
 		)
 		(stroke
@@ -2480,13 +2530,13 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 67.31) (xy 264.16 67.31)
+			(xy 256.54 142.24) (xy 256.54 157.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dcef3426-ace8-4e8d-bb8c-33c76238c38e")
+		(uuid "daeb8124-b16b-458c-9904-d297efe34152")
 	)
 	(wire
 		(pts
@@ -2540,26 +2590,6 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 69.85) (xy 320.04 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e36c2d0a-2d82-42d1-adb3-80071502a2b7")
-	)
-	(wire
-		(pts
-			(xy 304.8 73.66) (xy 304.8 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e691a4b4-ed7f-4560-85fe-4f86ff4ed20f")
-	)
-	(wire
-		(pts
 			(xy 149.86 80.01) (xy 149.86 82.55)
 		)
 		(stroke
@@ -2590,16 +2620,6 @@
 	)
 	(wire
 		(pts
-			(xy 285.75 48.26) (xy 285.75 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f50df9c1-686c-41ae-897a-11749e92fcb3")
-	)
-	(wire
-		(pts
 			(xy 90.17 69.85) (xy 90.17 76.2)
 		)
 		(stroke
@@ -2620,6 +2640,26 @@
 	)
 	(wire
 		(pts
+			(xy 252.73 142.24) (xy 252.73 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f801829a-40e7-4bc7-b4bf-d4df0e271377")
+	)
+	(wire
+		(pts
+			(xy 255.27 86.36) (xy 255.27 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa63769c-7170-4267-a4bd-c3b1ab7e618a")
+	)
+	(wire
+		(pts
 			(xy 224.79 77.47) (xy 224.79 78.74)
 		)
 		(stroke
@@ -2628,15 +2668,29 @@
 		)
 		(uuid "fa817364-6b5a-4069-a603-d87168e26212")
 	)
-	(wire
-		(pts
-			(xy 285.75 55.88) (xy 285.75 57.15)
+	(global_label "CURR_SENSE"
+		(shape input)
+		(at 256.54 157.48 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(uuid "35efa222-5767-4863-b4c1-712ba8b02ca4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 271.6808 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
 		)
-		(uuid "fc85552c-f66b-41b6-bd64-9c10724ee4de")
 	)
 	(global_label "CANH"
 		(shape input)
@@ -2675,30 +2729,6 @@
 		(uuid "e76d6cf3-759b-4f70-a9a1-196262101461")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 39.6338 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "CURR_SENSE"
-		(shape input)
-		(at 320.04 69.85 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ed4c3c82-ad71-4b1e-8b36-261b7eae5c6a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 335.1808 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2895,88 +2925,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 285.75 52.07 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1ab47421-3b4f-4c26-b84e-9305e63f5447")
-		(property "Reference" "C46"
-			(at 289.56 50.7999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 289.56 53.3399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 284.7848 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 285.75 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 285.75 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e5a14c71-14d0-45e5-9e0f-3a4523dabc0d")
-		)
-		(pin "2"
-			(uuid "ca5d1630-874b-451b-a8a4-3de99b2df46f")
-		)
-		(instances
-			(project "Shitty_GPS_Manbir"
-				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
-					(reference "C46")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 90.17 76.2 0)
 		(unit 1)
@@ -3137,88 +3085,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 304.8 77.47 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3ef3290d-1052-442f-8ee5-a1057f71a575")
-		(property "Reference" "C47"
-			(at 308.61 76.1999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 308.61 78.7399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 303.8348 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 304.8 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 304.8 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2870e0ac-4bd9-4f1e-b06c-c473d3b64fc4")
-		)
-		(pin "2"
-			(uuid "f10a193b-39c8-40da-819f-cbc4fe918570")
-		)
-		(instances
-			(project "Shitty_GPS_Manbir"
-				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
-					(reference "C47")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 175.26 77.47 0)
 		(unit 1)
@@ -3369,86 +3235,6 @@
 			(project "Shitty_GPS_Manbir"
 				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
 					(reference "#PWR089")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 297.18 69.85 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "479cbd4d-4b2f-46bb-8846-0d903be818e9")
-		(property "Reference" "R21"
-			(at 297.18 63.5 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "330R"
-			(at 297.18 66.04 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 297.434 68.834 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 297.18 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 297.18 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fbe5bbea-6b05-4026-92db-79db744b8d5e")
-		)
-		(pin "2"
-			(uuid "2d407fc0-1cb6-4ba8-961a-5fbf3d7a3582")
-		)
-		(instances
-			(project "Shitty_GPS_Manbir"
-				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
-					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -3799,6 +3585,166 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 245.11 142.24 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "62ae9de5-ea23-484d-8812-a98e5446433d")
+		(property "Reference" "C49"
+			(at 242.57 147.3199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 242.57 149.8599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 248.92 141.2748 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 245.11 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9d7a702-da75-475b-9901-26ec0569041e")
+		)
+		(pin "2"
+			(uuid "ae12cd80-9c4e-4d4d-925b-122536e00e85")
+		)
+		(instances
+			(project "Shitty_GPS_Manbir"
+				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
+					(reference "C49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 252.73 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "63466d3a-d634-4927-9c59-03d33352c4fa")
+		(property "Reference" "R23"
+			(at 257.81 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330R"
+			(at 257.81 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 253.746 134.874 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 252.73 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a30d04e-05d9-4848-a1da-21c5653266af")
+		)
+		(pin "2"
+			(uuid "d6795840-2875-4da8-bcea-7a9ca075d028")
+		)
+		(instances
+			(project "Shitty_GPS_Manbir"
+				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 191.77 62.23 180)
 		(unit 1)
 		(body_style 1)
@@ -3880,8 +3826,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 264.16 57.15 0)
+		(lib_id "Device:C")
+		(at 275.59 129.54 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3890,30 +3836,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "64aa8017-3fab-4d5f-9a29-a27b0a40a60e")
-		(property "Reference" "#PWR091"
-			(at 264.16 60.96 0)
-			(hide yes)
+		(uuid "6c62315a-e086-4c99-82ce-c9afcc59edd1")
+		(property "Reference" "C50"
+			(at 279.4 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 264.16 52.07 0)
+		(property "Value" "0.1uF"
+			(at 279.4 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 264.16 57.15 0)
+			(at 274.6248 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3924,7 +3871,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 264.16 57.15 0)
+			(at 275.59 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3934,8 +3881,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 264.16 57.15 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 275.59 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3946,12 +3893,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "5ada14cc-00cf-45d3-bb3f-03a15121c3e4")
+			(uuid "d734c89b-2c4a-4d5a-8a32-48f214a894a0")
+		)
+		(pin "2"
+			(uuid "05b642ef-c66a-49b8-9568-e5a36db7f305")
 		)
 		(instances
 			(project "Shitty_GPS_Manbir"
 				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
-					(reference "#PWR091")
+					(reference "C50")
 					(unit 1)
 				)
 			)
@@ -4114,6 +4064,162 @@
 			(project "Shitty_GPS_Manbir"
 				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
 					(reference "C36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 265.43 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "76185b64-e4c6-4588-be7a-8fafd4e5c7a3")
+		(property "Reference" "#PWR096"
+			(at 265.43 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 265.43 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 265.43 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 265.43 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5b3f89de-ceea-4893-a4fc-35ce370e7298")
+		)
+		(instances
+			(project "Shitty_GPS_Manbir"
+				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
+					(reference "#PWR096")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 240.03 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "841c1cfc-2f17-476e-b14c-29919a7d3a2e")
+		(property "Reference" "#PWR097"
+			(at 240.03 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 240.03 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 240.03 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 240.03 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41e6e4fb-caad-454f-bcc1-5c09b5026423")
+		)
+		(instances
+			(project "Shitty_GPS_Manbir"
+				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -4458,7 +4564,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 304.8 83.82 0)
+		(at 233.68 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4467,9 +4573,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9aaeca95-d455-425c-b829-006d614c277c")
-		(property "Reference" "#PWR095"
-			(at 304.8 90.17 0)
+		(uuid "a3deb411-c013-4fba-a103-aed3ae2c2e19")
+		(property "Reference" "#PWR0100"
+			(at 233.68 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4480,7 +4586,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 304.8 88.9 0)
+			(at 233.68 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4490,7 +4596,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 304.8 83.82 0)
+			(at 233.68 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4501,7 +4607,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 304.8 83.82 0)
+			(at 233.68 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4512,7 +4618,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 304.8 83.82 0)
+			(at 233.68 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4523,12 +4629,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7dc42283-bbd5-4133-8745-dd304d2f7c2e")
+			(uuid "b209fd02-8019-4e43-8d1b-199d0347e688")
 		)
 		(instances
 			(project "Shitty_GPS_Manbir"
 				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
-					(reference "#PWR095")
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -4689,6 +4795,84 @@
 			(project "Shitty_GPS_Manbir"
 				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
 					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 275.59 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b6e0adea-917e-4f36-868e-8a473dd7abba")
+		(property "Reference" "#PWR0101"
+			(at 275.59 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 275.59 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 275.59 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 275.59 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "212635b2-d989-4b3a-9cf4-20086827182f")
+		)
+		(instances
+			(project "Shitty_GPS_Manbir"
+				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -5029,8 +5213,9 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 276.86 45.72 0)
+		(lib_name "INA180_1")
+		(lib_id "canhw:INA180")
+		(at 252.73 118.11 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5038,11 +5223,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cc31e6eb-956b-463f-9018-539b84f27ae7")
-		(property "Reference" "#PWR093"
-			(at 276.86 49.53 0)
-			(hide yes)
+		(uuid "d4373561-5e0c-475d-be6e-03d674b1bedb")
+		(property "Reference" "U16"
+			(at 238.76 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5051,8 +5234,8 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 276.86 40.64 0)
+		(property "Value" "INA180A3"
+			(at 238.76 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5061,8 +5244,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 276.86 45.72 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 252.73 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5073,7 +5256,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 276.86 45.72 0)
+			(at 252.73 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5083,8 +5266,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 276.86 45.72 0)
+		(property "Description" ""
+			(at 252.73 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5093,14 +5276,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "5"
+			(uuid "f47d7ab4-d1da-446d-a038-636dd0d9da26")
+		)
+		(pin "3"
+			(uuid "c48c821b-6a0e-4118-94d9-0e11ec5a961a")
 		)
 		(pin "1"
-			(uuid "67373ca8-9dd3-44ba-8725-cd87a3329b86")
+			(uuid "9521d0d8-dce6-4a95-9c10-4a1cbced5b10")
+		)
+		(pin "2"
+			(uuid "5e57e686-e93a-47ea-836f-2184611199a9")
+		)
+		(pin "4"
+			(uuid "edb41922-c165-48de-b9d3-86889c57f2fd")
 		)
 		(instances
 			(project "Shitty_GPS_Manbir"
 				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
-					(reference "#PWR093")
+					(reference "U16")
 					(unit 1)
 				)
 			)
@@ -5187,8 +5382,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 264.16 82.55 0)
+		(lib_id "power:+3V3")
+		(at 276.86 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5197,9 +5392,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e334537d-6f33-4659-8f00-1e3ef82a8c47")
-		(property "Reference" "#PWR092"
-			(at 264.16 88.9 0)
+		(uuid "e0c59aa4-aaaf-4e80-be46-0450397ec839")
+		(property "Reference" "#PWR098"
+			(at 276.86 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5209,8 +5404,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 264.16 87.63 0)
+		(property "Value" "+3V3"
+			(at 276.86 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5220,7 +5415,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 264.16 82.55 0)
+			(at 276.86 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5231,7 +5426,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 264.16 82.55 0)
+			(at 276.86 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5241,86 +5436,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 264.16 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "23761a6f-4967-4fd7-b5e2-05c21e78ce85")
-		)
-		(instances
-			(project "Shitty_GPS_Manbir"
-				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
-					(reference "#PWR092")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 285.75 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e5f56fd3-e9b6-4a30-b320-bc5b33f48b9c")
-		(property "Reference" "#PWR094"
-			(at 285.75 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 285.75 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 285.75 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 285.75 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 285.75 57.15 0)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 276.86 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5331,12 +5448,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "0effadd8-7f87-49d4-b063-d93c58da2f9d")
+			(uuid "ca2126e0-7a55-4064-81b4-37aef9002d93")
 		)
 		(instances
 			(project "Shitty_GPS_Manbir"
 				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
-					(reference "#PWR094")
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -5415,96 +5532,6 @@
 			(project "Shitty_GPS_Manbir"
 				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
 					(reference "#PWR064")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "INA180_1")
-		(lib_id "canhw:INA180")
-		(at 280.67 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ef0948ec-2c73-469f-b656-33eb061e3591")
-		(property "Reference" "U15"
-			(at 279.4 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "INA180A3"
-			(at 279.4 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 280.67 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 280.67 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 280.67 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "6c6bb9b5-2aee-4a56-90ca-411a1a351c3e")
-		)
-		(pin "3"
-			(uuid "e6b7f141-4410-4d6e-bd12-4393f0f671bd")
-		)
-		(pin "1"
-			(uuid "e8339a0d-1a4d-42fb-b530-499f3562caf8")
-		)
-		(pin "2"
-			(uuid "caff4b3a-11f5-4da4-81c3-e179199c4fce")
-		)
-		(pin "4"
-			(uuid "dd300d53-d7ea-4d35-b736-dd4f50ae8d71")
-		)
-		(instances
-			(project "Shitty_GPS_Manbir"
-				(path "/493e5c03-507d-4ad7-8caf-0cf91e819dbd/7784ebcd-fbac-4e87-a870-9d329dd0bf4a"
-					(reference "U15")
 					(unit 1)
 				)
 			)
